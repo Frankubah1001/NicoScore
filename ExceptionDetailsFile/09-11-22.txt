@@ -1,0 +1,24 @@
+-----------Exception Details on  11/9/2022 3:30:16 PM---------------- - 
+------------------------------------------------------------------------------------------------------
+
+
+
+Log Wriiten Date: 11/9/2022 3:30:16 PM
+
+Error Line No : ine 190
+
+Error Message: NullReferenceException
+
+Exception Type: System.NullReferenceException
+
+Error Location : Object reference not set to an instance of an object.
+
+ Error Page Url: http://192.168.1.5/NICOScore/reportHistory.aspx/exportData
+
+User Host IP: 
+
+
+-----------------------------------------------------*End*--------------------------------------------------
+
+
+

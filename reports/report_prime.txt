@@ -1,0 +1,378 @@
+<div class=" flex justify-start">
+<div class="_page_1a695_1">
+<div class="_header_1a695_47">
+<div>
+<img alt="Your Company" src="images/home.aspx.png" class="_logo_1a695_63">
+</div>
+<div class="_addressheader_1a695_75">
+<p>X-Score Consumer Report - Prime</p>
+<p class="_address_1a695_75">No 37/37A Raymond Njoku Street, Ikoyi, Lagos, Nigeria<br>Tel No:+234 (1) 453 4908, +234 (909) 114 1981<br>website:www.firstcentralcreditbureau.com<br>Email: info@firstcentralcreditbureau.com</p>
+</div>
+</div>
+<div class="_section_1a695_127">
+<div class="_sectionHeader_1a695_139">
+<p class="_sectionTitle_1a695_157">FirstCentral Consumer Score</p>
+<p class="_sectionTitleBorder_1a695_205">
+</p>
+<p class="_sectionTitleImage_1a695_229">Consumer Image</p>
+</div>
+<p class="_sectionDescription_1a695_253">This section contains the Customer's FirstCentral Consumer Score.</p>
+<div class="_enquiryheader_1a695_701">
+<div class="_firstCentralconsumerscoreGrid_1a695_721">
+<div class="_firstCentralconsumerscore_1a695_721">
+<div>
+<div class="_firstCentralconsumerscorestatRow_1a695_833">
+<div>
+</div>
+<div>
+</div>
+<div>
+</div>
+<div>
+<img alt="Your Company" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABYAAAAXCAYAAAAP6L+eAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEUSURBVEhL7dOxCoJQFMZxIegJkoIGW4LoAYK2nqCp96kInDSQqCmStqBBfAKDHsCxNsdGR4eGU5/dpFvHugU19Ycz5fl5tdLoS/0e9nYeaUPt5ZhbU2zI5cL9TZ+FpBlo1Fv3xIbcH876w1nfh/GHAHadzrLDY7dzhpuzprTnhm7qZXB31aXCqMADb4zhGJQcE/lVtOYtKo6K7ILKNKYNipM4tSQYd2ov2h/h1XE1Q9HDlwe8Pqmzy3lTc2oUxZEQLj3ACHfGY3HI/XAoYmEEHI/HYdep2BUKD6HYkMuFEU6CE72LoqcwAq5buoSWrBIFUSCu4HsJI5wMJwRatsvk733xSX5KMAKOd66CImUY4aeoFtEJ8ULiPDmMSh0AAAAASUVORK5CYII=" class="_pointer_1a695_1091">
+</div>
+</div>
+<div class="_firstCentralconsumerscorestatRow_1a695_833">
+<div>
+<div class="_firstCentralconsumerscorestatHeader_1a695_859 _firstCentralconsumerscorestatCom365Above_1a695_945">
+<p class="_firstCentralconsumerscorestatWhiteText_1a695_897">HIGH RISK</p>
+</div>
+<div class="_firstCentralconsumerscorestatDescription_1a695_869">
+<p class="_firstCentralconsumerscorestatDescriptionText_1a695_881">300-629</p>
+</div>
+</div>
+<div>
+<div class="_firstCentralconsumerscorestatHeader_1a695_859 _firstCentralconsumerscorestatCom181to365_1a695_935">
+<p class="_firstCentralconsumerscorestatWhiteText_1a695_897">FAIR RISK</p>
+</div>
+<div class="_firstCentralconsumerscorestatDescription_1a695_869">
+<p class="_firstCentralconsumerscorestatDescriptionText_1a695_881">630-689</p>
+</div>
+</div>
+<div>
+<div class="_firstCentralconsumerscorestatHeader_1a695_859 _firstCentralconsumerscorestatCom91to180_1a695_923">
+<p class="_firstCentralconsumerscorestatWhiteText_1a695_897">MEDIUM RISK</p>
+</div>
+<div class="_firstCentralconsumerscorestatDescription_1a695_869">
+<p class="_firstCentralconsumerscorestatDescriptionText_1a695_881">690-719</p>
+</div>
+</div>
+<div>
+<div class="_firstCentralconsumerscorestatHeader_1a695_859 _firstCentralconsumerscorestatCom90Below_1a695_913">
+<p class="_firstCentralconsumerscorestatWhiteText_1a695_897">LOW RISK</p>
+</div>
+<div class="_firstCentralconsumerscorestatDescription_1a695_869">
+<p class="_firstCentralconsumerscorestatDescriptionText_1a695_881">720 and Above</p>
+</div>
+</div>
+</div>
+</div>
+<div>
+<p class="_firstCentralconsumerscorebreakdown_1a695_783">Score Summary Breakdown </p>
+<p class="_firstCentralconsumerscorebreakdowndesc_1a695_797">* The below Breakdown is the Score for each Category as Respresented </p>
+<div class="_firstCentralconsumerscoreRow_1a695_749">
+<p class="_firstCentralconsumerscorelabel_1a695_765">Repayment History:</p>
+<p class="_firstCentralconsumerscorevalue_1a695_811" id="prime_scoreSummary_RepaymentHistory"></p>
+<p class="_firstCentralconsumerscorelabel_1a695_765">Length of Credit History: </p>
+<p class="_firstCentralconsumerscorevalue_1a695_811" id="prime_scoreSummary_LengthOfCreditHistory"></p>
+</div>
+<div class="_firstCentralconsumerscoreRow_1a695_749">
+<p class="_firstCentralconsumerscorelabel_1a695_765">Total Amount Owed:</p>
+<p class="_firstCentralconsumerscorevalue_1a695_811" id="prime_scoreSummary_TotalAmountOwed"></p>
+<p class="_firstCentralconsumerscorelabel_1a695_765">Number of Credits:</p>
+<p class="_firstCentralconsumerscorevalue_1a695_811" id="prime_scoreSummary_NumberOfCredits"></p>
+</div>
+<div class="_firstCentralconsumerscoreRow_1a695_749">
+<p class="_firstCentralconsumerscorelabel_1a695_765">Types of Credit(s) in Use:</p>
+<p class="_firstCentralconsumerscorevalue_1a695_811" id="prime_scoreSummary_TypesOfCredit"></p>
+<p class="_firstCentralconsumerscorelabel_1a695_765"> </p>
+<p class="_firstCentralconsumerscorevalue_1a695_811"> </p>
+</div>
+</div>
+</div>
+<div class="_firstCentralconsumerscoretable_1a695_955">
+<div class="_firstCentralconsumerscoretableRow_1a695_975 _firstCentralconsumerscoretableHeader_1a695_995">
+<div class="_firstCentralconsumerscoretableCol_1a695_1007">
+<p class="_firstCentralconsumerscoretableheaderCell_1a695_1081">SCORE DATE</p>
+</div>
+<div class="_firstCentralconsumerscoretableCol_1a695_1007">
+<p class="_firstCentralconsumerscoretableheaderCell_1a695_1081">SCORE</p>
+</div>
+<div class="_firstCentralconsumerscoretableCol_1a695_1007">
+<p class="_firstCentralconsumerscoretableheaderCell_1a695_1081">CREDIT SCORE CLASS</p>
+</div>
+</div>
+<div id="prime_scoreTableData"></div>
+</div>
+</div>
+<div>
+<div class="_xscoconsumerImage_1a695_683">
+</div>
+</div>
+</div>
+</div>
+<div class="_section_1a695_127">
+<div class="_sectionHeader_1a695_139">
+<p class="_otherSectionTitle_1a695_181">Enquiry Input Details</p>
+<p class="_sectionTitleOrderBorder_1a695_217">
+</p>
+</div>
+<p class="_sectionDescription_1a695_253">This section includes the user's search input details and matching rate.</p>
+<div class="_enquiryinputdetailsGrid_1a695_275">
+<div class="_enquiryinputdetailsRow_1a695_287">
+<p class="_enquiryinputdetailslabel_1a695_323">Enquiry Date</p>
+<p class="_enquiryinputdetailsvalue_1a695_301" id="prime_enqDate"></p>
+</div>
+<div class="_enquiryinputdetailsRow_1a695_287">
+<p class="_enquiryinputdetailslabel_1a695_323">Enquiry Type</p>
+<p class="_enquiryinputdetailsvalue_1a695_301" id="prime_enqType"></p>
+</div>
+<div class="_enquiryinputdetailsRow_1a695_287">
+<p class="_enquiryinputdetailslabel_1a695_323">Subscriber Name</p>
+<p class="_enquiryinputdetailsvalue_1a695_301" id="prime_subName"></p>
+</div>
+<div class="_enquiryinputdetailsRow_1a695_287">
+<p class="_enquiryinputdetailslabel_1a695_323">Subscriber User Name</p>
+<p class="_enquiryinputdetailsvalue_1a695_301" id="prime_subUserName"></p>
+</div>
+<div class="_enquiryinputdetailsRow_1a695_287">
+<p class="_enquiryinputdetailslabel_1a695_323">Enquiry Input</p>
+<p class="_enquiryinputdetailsvalue_1a695_301" id="prime_enqInput"></p>
+</div>
+<div class="_enquiryinputdetailsRow_1a695_287">
+<p class="_enquiryinputdetailslabel_1a695_323">Enquiry Reason</p>
+<p class="_enquiryinputdetailsvalue_1a695_301" id="prime_enqReason"></p>
+</div>
+<div class="_enquiryinputdetailsRow_1a695_287">
+<p class="_enquiryinputdetailslabel_1a695_323">Matching Rate</p>
+<p class="_enquiryinputdetailsvalue_1a695_301" id="prime_matchingRate"></p>
+</div>
+</div>
+</div>
+<div class="_section_1a695_127">
+<div class="_sectionHeader_1a695_139">
+<p class="_otherSectionTitle_1a695_181">Subjects List</p>
+<p class="_sectionTitleOrderBorder_1a695_217">
+</p>
+</div>
+<p class="_sectionDescription_1a695_253">The subjects list contains all consumers included in the search</p>
+<div class="_table_1a695_561">
+<div class="_tableHeader_1a695_573">
+<p class="_tableHeaderCell_1a695_587">FirstCentral Ref No.</p>
+<p class="_tableHeaderCell2_1a695_607">Subject Details</p>
+</div>
+<div id="prime_subjectListData"></div>
+</div>
+</div>
+<div class="_section_1a695_127">
+<div class="_sectionHeader_1a695_139">
+<p class="_otherSectionTitle_1a695_181">Personal Details</p>
+<p class="_sectionTitleOrderBorder_1a695_217">
+</p>
+</div>
+<p class="_sectionDescription_1a695_253">This section includes the consumer's demographic information.</p>
+<p class="_Personaldetailsummary_1a695_461" id="prime_psDetailsSummaryTitle"></p>
+<div class="_PersonaldetailsGrid_1a695_385">
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">FirstCentral Reference Number</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_RefNo"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">Unique Tracking Number</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_TrackingNo"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">Surname</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_Surname"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">Other Names</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_OtherNames"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">First Name</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_FirstName"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">Bank Verification Number (BVN)</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_BVN"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">Date of Birth</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_DOB"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">Gender</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_Gender"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">Marital Status</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_MaritalStatus"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">No. of Dependants</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_Dependants"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">National ID Number</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_NationalID"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">PENCOM ID</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_PencomID"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">Driver's License Number</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_DriversLicense"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">Passport Number</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_PassportNo"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">Other ID Number</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_OtherID"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">Nationality</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_Nationality"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">Latest Residential Address</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_ResidentialAddress"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">Latest Postal Address</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_PostalAddress"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<p class="_Personaldetaillabel_1a695_417">
+<span>&nbsp;</span>
+</p>
+<p class="_Personaldetailvalue_1a695_439"> </p>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<p class="_Personaldetaillabel_1a695_417">
+<span>&nbsp;</span>
+</p>
+<p class="_Personaldetailvalue_1a695_439"> </p>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<p class="_Personaldetaillabel_1a695_417">
+<span>&nbsp;</span>
+</p>
+<p class="_Personaldetailvalue_1a695_439"> </p>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<p class="_Personaldetaillabel_1a695_417">
+<span>&nbsp;</span>
+</p>
+<p class="_Personaldetailvalue_1a695_439"> </p>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<p class="_Personaldetaillabel_1a695_417">
+<span>&nbsp;</span>
+</p>
+<p class="_Personaldetailvalue_1a695_439">Lagos </p>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<p class="_Personaldetaillabel_1a695_417">
+<span>&nbsp;</span>
+</p>
+<p class="_Personaldetailvalue_1a695_439"> </p>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">Home Telephone</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_HomeTel"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">Work Telephone</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_WorkTel"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">Current Employer</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_Employer"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">Property Ownership Type</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_PropertyType"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">Email Address</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_Email"></div>
+</div>
+<div class="_PersonaldetailRow_1a695_403">
+<div class="_Personaldetaillabel_1a695_417">Mobile Number</div>
+<div class="_Personaldetailvalue_1a695_439" id="prime_psFixed_MobileNo"></div>
+</div>
+</div>
+</div>
+<div class="_section_1a695_127">
+<div class="_sectionHeader_1a695_139">
+<p class="_otherSectionTitle_1a695_181">Credit Account Summary</p>
+<p class="_sectionTitleOrderBorder_1a695_217">
+</p>
+</div>
+<p class="_sectionDescription_1a695_253">This section includes a summary of all aggregated credit and loan informations</p>
+<div class="_CreditAccountRatingenquiryheader_1a695_1271">
+<div class="_CreditAccountRatingdetailsGrid_1a695_1287">
+<div class="_CreditAccountRatingdetailRow_1a695_1303">
+<p class="_companydirectorshiplabel_1a695_2811">
+</p>
+<p class="_companydirectorshipvalue_1a695_2833">Counts </p>
+</div>
+<div class="_CreditAccountRatingdetailRow_1a695_1303">
+<p class="_companydirectorshiplabel_1a695_2811">Total Number of Account Reported</p>
+<p class="_companydirectorshipvalue_1a695_2833" id="prime_summary_totalAccounts"></p>
+</div>
+<div class="_CreditAccountRatingdetailRow_1a695_1303">
+<p class="_companydirectorshiplabel_1a695_2811">Number of Account In Good Standing</p>
+<p class="_companydirectorshipvalue_1a695_2833" id="prime_summary_goodStanding"></p>
+</div>
+<div class="_CreditAccountRatingdetailRow_1a695_1303">
+<p class="_companydirectorshiplabel_1a695_2811">Number of Account In Bad Standing</p>
+<p class="_companydirectorshipvalue_1a695_2833" id="prime_summary_badStanding"></p>
+</div>
+</div>
+</div>
+</div>
+<div class="_section_1a695_127">
+<div class="_sectionHeader_1a695_139">
+<p class="_otherSectionTitle_1a695_181">Performance Classification</p>
+<p class="_sectionTitleOrderBorder_1a695_217">
+</p>
+</div>
+<p class="_sectionDescription_1a695_253">This section includes a summary of Performance Classification</p>
+<div class="_CreditAccountRatingenquiryheader_1a695_1271">
+<div class="_CreditAccountRatingdetailsGrid_1a695_1287">
+<div class="_CreditAccountRatingdetailRow_1a695_1303">
+<p class="_companydirectorshiplabel_1a695_2811">Number of Loans Performing</p>
+<p class="_companydirectorshipvalue_1a695_2833" id="prime_performance_performing"></p>
+</div>
+<div class="_CreditAccountRatingdetailRow_1a695_1303">
+<p class="_companydirectorshiplabel_1a695_2811">Number of Substandard Loans</p>
+<p class="_companydirectorshipvalue_1a695_2833" id="prime_performance_substandard"></p>
+</div>
+<div class="_CreditAccountRatingdetailRow_1a695_1303">
+<p class="_companydirectorshiplabel_1a695_2811">Number of Doubtful Loans</p>
+<p class="_companydirectorshipvalue_1a695_2833" id="prime_performance_doubtful"></p>
+</div>
+<div class="_CreditAccountRatingdetailRow_1a695_1303">
+<p class="_companydirectorshiplabel_1a695_2811">Number of Lost Loans</p>
+<p class="_companydirectorshipvalue_1a695_2833" id="prime_performance_lost"></p>
+</div>
+</div>
+</div>
+</div>
+<p class="_disclaimer_1a695_113">Disclaimer <br>
+<br>This information contained in this report has been compiled on the data provided by the subscribers of FirstCentral or other authorized sources and may not have been independently verified by FirstCentral. It does not represent the opinion of FirstCentral Nigeria on the creditworthiness or appropriateness of the subject(s) for any credit facility.<br>
+<br>FirstCentral does not make or give warranties with respect to the information contained in this report, express or implied, statutory or otherwise, including but not limited to warranties of accuracy, merchantability, and fitness for a particular purpose.<br>
+<br>By furnishing this information, FirstCentral does not underwrite or assume any legal responsibility in any manner whatsoever, and hereby denies liability, for any losses or damage that may result from use of this report as a consequence of any inaccuracies in, or any omissions from, the information which it may contain.<br>
+<br>The information contained in this report is supplied on a strictly confidential basis to you and shall not be disclosed to any other person. The information contained in this report shall be used only for permissible purpose as defined by the Credit Reporting Act, 2017 and by the Central Bank of Nigeria’s Guidelines made pursuant thereto</p>
+<div class="">
+<p class="text-xxs font-bold text-gray-600 mt-2" id="prime_extractionDate"></p>
+<p>
+</p>
+</div>
+</div>
+</div>

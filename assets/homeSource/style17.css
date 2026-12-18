@@ -1,0 +1,211 @@
+﻿* {
+}
+
+.span9 {
+    float: left;
+    width: 870px;
+}
+
+.main {
+    float: left;
+    width: 80%;
+    padding: 0 20px;
+    overflow: hidden;
+}
+
+table {
+    /* width: 100%; */
+    border-collapse: collapse;
+}
+/* Zebra striping */
+tr:nth-of-type(odd) {
+ /*   background: #eee;*/
+}
+
+th {
+   /* background: #ccc;*/
+    color: white;
+    font-weight: bold;
+}
+
+td, th {
+    padding: 15px;
+   /* border: 1px solid #ccc;*/
+    text-align: left;
+}
+
+/*New CSS Start*/
+
+
+/*----- Toggle Button -----*/
+.toggle-nav {
+    display: none;
+}
+
+/*----- Menu -----*/
+@media screen and (min-width: 860px) {
+    .menu {
+        width: 100%;
+        padding: 10px 10px;
+        box-shadow: 0px 1px 1px rgba(0,0,0,0.15);
+        border-radius: 1px;
+        background: #2d2b32 !important;
+    }
+}
+
+.main2 {
+    float: left;
+    width: 90%;
+    overflow: hidden;
+}
+
+
+.module-body {
+    float: left;
+    width: 100%;
+}
+
+.menu li:last-child {
+    margin-right: 0px;
+}
+
+.menu a {
+    text-shadow: 0px 1px 0px rgba(0,0,0,0.5);
+    transition: color linear 0.15s;
+}
+
+    .menu a:hover, .menu .current-item a {
+        text-decoration: none;
+    }
+
+
+/*----- Responsive -----*/
+@media screen and (max-width: 1150px) {
+    .wrap {
+        width: 80%;
+    }
+}
+
+
+@media screen and (max-width: 860px) {
+    .menu {
+        position: relative;
+        display: inline-block;
+        float: left;
+        width: 60%;
+    }
+
+    .span9 {
+        float: left;
+        width: 90%;
+    }
+
+    .menu ul.active {
+        display: none;
+    }
+
+    .menu ul {
+        width: 80%;
+        position: absolute;
+        top: 120%;
+        left: 0px;
+    }
+
+        .menu ul:after {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top: 0%;
+            left: 100%;
+        }
+
+    .main {
+        float: left;
+        width: 100%;
+        height: 20px;
+        padding: 20px 20px;
+        overflow: hidden;
+    }
+
+    .main2 {
+        float: left;
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .module-body {
+        float: left;
+        width: 100%;
+    }
+
+    .text-muted {
+        text-align: center;
+    }
+
+    .menu li {
+        margin: 0px 0px 0px 0px !important;
+        float: none;
+    }
+
+    .menu a {
+        display: block;
+    }
+
+    .toggle-nav {
+        padding: 10px;
+        float: left;
+        display: inline-block;
+        font-size: 30px;
+        background-color: #2d2b32;
+        margin-bottom: 10px
+    }
+
+        .toggle-nav:hover, .toggle-nav.active {
+            text-decoration: none;
+            color: #66a992;
+        }
+
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+        /* Hide table headers (but not display: none;, for accessibility) */
+        thead tr {
+            position: absolute;
+            top: -9999px;
+            left: -9999px;
+        }
+
+    tr {
+        /*border: 1px solid #ccc;*/
+        color: #333
+    }
+
+    tbody tr:nth-child(odd) {
+      /*  background-color: #eeeeee;*/
+        color: white;
+    }
+
+    td {
+        /* Behave  like a "row" */
+        border: none;
+        /*border-bottom: 1px solid #eee;*/
+        position: relative;
+        padding-left: 10%;
+        padding-left: 10%;
+    }
+
+        td:nth-of-type(1):before {
+            content: "";
+        }
+
+        td:nth-of-type(2):before {
+            content: "";
+        }
+
+        td:nth-of-type(3):before {
+            content: "";
+        }
+
+       
+}

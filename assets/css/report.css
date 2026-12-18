@@ -1,0 +1,357 @@
+#report-nav
+{
+	background:#f0f0f0 !important;
+}
+        #ContentPlaceHolder2_date_of_birth
+        {
+            line-height: 1.4 !important;
+            padding: 0 !important;
+        }
+        .popPaging_Report1, .popPaging_Report {
+            display: none;
+        }
+
+        .report-page-size input {
+            width: 20px;
+            text-align: center;
+        }
+
+        #ReportASPxCallbackPanel_ReportViewer1_Div {
+            margin: 0 auto !important;
+        }
+        /*Modal*/
+        @import url('https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,700');
+
+        .ddr {
+            min-width: 228px !important;
+        }
+
+        .opacity1 {
+            opacity: 1;
+        }
+
+        .resetWidth {
+            min-width: 69% !important;
+        }
+
+        #report-nav {
+            width: 100%;
+            border: thin groove silver;
+            height: 25px;
+            margin-top: 10px;
+        }
+
+        .left-content ul li.active {
+            background-color: #f7b64b !important;
+            border-bottom: solid 1px #EFEFEF !important;
+            border-bottom-color: rgb(239, 239, 239) !important;
+            border-bottom-style: solid !important;
+            border-bottom-style: solid !important;
+            border-bottom-color: #DCDCDC !important;
+        }
+
+        .left-content ul li {
+            border-bottom: solid 1px #EFEFEF !important;
+            border-bottom-color: rgb(239, 239, 239) !important;
+            border-bottom-style: solid !important;
+            border-bottom-style: solid !important;
+            border-bottom-color: #DCDCDC !important;
+        }
+
+            .left-content ul li a span {
+            }
+
+        /*
+               start result grid css
+           */
+        #txtSearch {
+            min-width: 50% !important;
+            height: 30px;
+            padding-bottom: 0px;
+            padding-top: 0px;
+        }
+
+        .dDropdown {
+            color: #fff;
+            padding: 5px 10px;
+            border-radius: 5px 12px;
+            background-color: white;
+            width: 200px;
+            color: black;
+        }
+
+        .viewRecord {
+            background: url(assets/images/viewreport_1.png) center center no-repeat !important;
+            background-size: contain;
+            display: flex;
+            transition: transform .4s;
+            border-bottom-width: 0px !important;
+            border-top-width: 0px !important;
+            border-right-width: 0px !important;
+            border-left-width: 0px !important;
+            padding-top: 12px !important;
+        }
+
+        .modal-content .show {
+            width: 100% !important;
+            display: table !important;
+        }
+
+        .viewRecord:hover {
+            transform: scale(1.3);
+        }
+
+        .viewRecord:focus {
+            border: none !important;
+            outline: none;
+            box-shadow: none !important;
+        }
+
+        .ratingUi {
+            height: 19px;
+            width: 0;
+            background: #edd0f4 url('assets/images/DXR.axd.png') repeat-x left top;
+        }
+
+        .rating-span {
+            height: 19px;
+            width: 100%;
+            border: 1px solid #b9bac3;
+            /*background: #f3f4f5 url('assets/images/rating-span.png') repeat-x left top; */
+            margin-top: -18px;
+        }
+
+        .ratingText {
+            margin-top: -18px;
+            text-align: center;
+        }
+
+        #search-result .table-striped tbody tr:nth-of-type(2n+1) {
+            background-color: #f7f4fd !important;
+        }
+
+        #search-result {
+            font-family: Tahoma;
+            font-size: 10px;
+        }
+
+        .view-report {
+            cursor: pointer;
+            border: none !important;
+        }
+
+        #reportLoading {
+            width: 200px;
+            margin: 0 auto;
+            margin-top: 100px;
+        }
+
+            #reportLoading img {
+                width: 64px;
+            }
+
+        #search-result tbody tr {
+        }
+
+        #search-result tbody td {
+            max-width: 100px;
+        }
+
+        .searchHeaders {
+            max-width: 100%;
+        }
+
+        .rightside {
+            margin-left: 84%;
+        }
+
+        .leftside {
+            width: 81%;
+        }
+
+        #verifyAccount {
+            display: none;
+        }
+        /*
+
+               End result grid css
+           */
+
+        #ContentPlaceHolder2_rptPager_lnkPage_0 a:hover:not(.active) {
+            background-color: #ddd;
+        }
+
+        #ContentPlaceHolder2_rptPager_lnkPage_0 {
+            background: white !important;
+            color: black;
+        }
+
+        .pagination a {
+            color: black;
+            float: left;
+            padding: 8px 16px;
+            text-decoration: none;
+            transition: background-color .3s;
+        }
+
+            .pagination a.active {
+                background-color: dodgerblue;
+                color: white;
+            }
+
+            .pagination a:hover:not(.active) {
+                background-color: #ddd;
+            }
+
+        .popPaging a {
+            color: black;
+            float: left;
+            padding: 2px 4px;
+            margin-top: 20px;
+            text-decoration: none;
+            font-size: 11px;
+            cursor: pointer;
+        }
+
+        .popPaging {
+            color: black;
+            float: left;
+            text-decoration: none;
+            font-size: 10px;
+        }
+
+         .popPaging a:hover:not(.active) {
+                background-color: #ddd;
+            }
+
+            .popPaging .aspNetDisabled {
+                background-color: cornflowerblue !important;
+                color: white;
+            }
+
+        .paging a {
+            color: black;
+            float: left;
+            padding: 2px 4px;
+            margin-top: 20px;
+            text-decoration: none;
+            font-size: 11px;
+            cursor: pointer;
+        }
+
+        .paging {
+            color: black;
+            float: left;
+            text-decoration: none;
+            font-size: 10px;
+        }
+
+            .paging a:hover:not(.active) {
+                background-color: #ddd;
+            }
+
+            .paging .aspNetDisabled {
+                background-color: cornflowerblue !important;
+                color: white;
+            }
+
+.module {
+    margin-left: -27px;
+    display: table;
+    min-width: 700px;
+}
+
+#ReportASPxCallbackPanel_ReportViewer1_Div {
+    height: auto !important;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Float four columns side by side */
+.cardColumn {
+    float: left;
+    width: 90%;
+    padding: 0 10px;
+}
+
+/* Remove extra left and right margins, due to padding */
+.cardRow {
+    margin: 0 auto;
+    padding: 50px;
+}
+
+    /* Clear floats after the columns */
+    .cardRow:after {
+        content: "";
+        display: table;
+        clear: both;
+    }
+
+/* Responsive columns */
+@media screen and (max-width: 600px) {
+    .cardColumn {
+        width: 100%;
+        display: block;
+        margin-bottom: 20px;
+    }
+}
+
+/* Style the counter cards */
+.card {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    padding: 16px;
+    text-align: center;
+    background-color: #f1f1f1;
+}
+
+.export {
+    position: relative;
+    float: right;
+    margin-top: -15px;
+}
+
+.loader {
+    display: none;
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+}
+
+.loading {
+    border: 2px solid #ccc;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border-top-color: #1ecd97;
+    border-left-color: #1ecd97;
+    animation: spin 1s infinite ease-in;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/*tr {
+    display: block !important;
+}
+*/
+.cs9361CB72 {
+    width: 505px !important;
+}
+
+#report-nav tr {
+    width: 100%;
+}

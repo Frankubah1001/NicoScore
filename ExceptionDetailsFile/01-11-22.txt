@@ -1,0 +1,24 @@
+-----------Exception Details on  11/1/2022 10:42:59 AM---------------- - 
+------------------------------------------------------------------------------------------------------
+
+
+
+Log Wriiten Date: 11/1/2022 10:42:59 AM
+
+Error Line No : ine 538
+
+Error Message: NullReferenceException
+
+Exception Type: System.NullReferenceException
+
+Error Location : Object reference not set to an instance of an object.
+
+ Error Page Url: http://192.168.1.5/NICOscore/reportHistory.aspx/exportData
+
+User Host IP: 
+
+
+-----------------------------------------------------*End*--------------------------------------------------
+
+
+

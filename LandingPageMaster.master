@@ -1,0 +1,172 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="LandingPageMaster.master.cs" Inherits="NICO_LandingPageMaster" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="author" content="">
+ <link rel="icon" href="NICO_Assets/images/favicon-1.png" sizes="32x32" />
+    <link rel="icon" href="NICO_Assets/images/favicon-2.png" sizes="192x192" />
+
+  <meta name="description" content="" />
+  <meta name="keywords" content="bootstrap, bootstrap4" />
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="NICO_Assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="NICO_Assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" href="NICO_Assets/css/owl.theme.default.min.css">
+  <link rel="stylesheet" href="NICO_Assets/fonts/icomoon/style.css">
+  <link rel="stylesheet" href="NICO_Assets/fonts/feather/style.css">
+  <link rel="stylesheet" href="NICO_Assets/fonts/flaticon/font/flaticon.css">
+  <link rel="stylesheet" href="NICO_Assets/css/jquery.fancybox.min.css">
+  <link rel="stylesheet" href="NICO_Assets/css/aos.css">
+  <link rel="stylesheet" href="NICO_Assets/css/style.css">
+
+  <title>NICO CredScore</title>
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style>
+        .site-nav{
+    position: fixed !important;
+    background-color: #fff !important;
+    top: 0 !important;
+    left: 0px !important;
+    right: 0px !important;
+        }
+   
+
+    </style>
+</head>
+<body data-spy="scroll" data-target="#sidenav">
+    <div class="site-mobile-menu site-navbar-target">
+      <div class="site-mobile-menu-header">
+        <div class="site-mobile-menu-close">
+          <span class="icofont-close js-menu-toggle"></span>
+        </div>
+      </div>
+      <div class="site-mobile-menu-body"></div>
+    </div>
+
+    <!-- Start Navbar -->
+    <div class="container">
+        <nav class="site-nav">
+            <div class="logo text-decoration-none" style="margin-left: 50px;">
+                <a href="NICO_LandingPage.aspx" class="text-decoration-none" style="text-decoration: none !important;">
+                   <img src="NICO_Assets/images/snapcheck-transparent.png" style="width: 115px; height: 75px;"/> </a>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-12 col-sm-12 col-lg-12 site-navigation text-center">
+                    <asp:ContentPlaceHolder ID="navbarContent" runat="server">
+
+                    </asp:ContentPlaceHolder>
+                    <a href="#" class="burger dark ml-auto site-menu-toggle js-menu-toggle d-block d-lg-none text-black" data-toggle="collapse" data-target="#main-navbar">
+                        <span></span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+        <!-- END nav -->
+    </div>
+    <!-- End Navbar --->
+
+    <asp:ContentPlaceHolder ID="Body" runat="server">
+    </asp:ContentPlaceHolder>
+
+    <!-- Start Footer -->
+    <div class="site-footer border-top">
+        <div class="container ">
+            <div class="row justify-content-between">
+                <div class="col-lg-4">
+                    <div class="widget">
+                        <h3>About</h3>
+                        <p>NICO enables businesses in a variety of industries to harness data insights to make complicated, crucial decisions at scale with precision and certainty.</p>
+                    </div>
+                    <div class="widget">
+                        <h3>Connect with us</h3>
+                        <ul class="social list-unstyled">
+                            <li><a href="http://www.facebook.com/firstcentralng"><span class="icon-facebook icon-size"></span></a></li>
+                            <li><a href="https://www.instagram.com/firstcentralng"><span class="icon-instagram icon-size"></span></a></li>
+                            <li><a href="http://www.twitter.com/firstcentralng"><span class="icon-twitter icon-size"></span></a></li>
+                            <li><a href="https://www.linkedin.com/company/xds-credit-bureau-ltd/"><span class="icon-linkedin icon-size"></span></a></li>
+                            <li><a href="https://www.youtube.com/channel/UC7kCm6sDazdHsDcIwlpvPQA"><span class="icon-youtube icon-size"></span></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="row" style="">
+                        <div class="col-12">
+                            <div class="widget">
+                                <h3>Navigations</h3>
+                            </div>
+                        </div>
+                        <div class="col-6 col-sm-6 col-md-6">
+                            <div class="widget">
+                                <ul class="links list-unstyled" style="text-decoration: none !important">
+                                    <li><a href="NICO_LandingPage.aspx">Home</a></li>
+                                    <li><a href="AboutUs.aspx">About Us</a></li>
+                                    <li><a href="Pricing.aspx">Pricing</a></li>
+                                    <li><a href="blogPage.aspx">Blog</a></li>
+                                    <li><a href="ContactPage.aspx">Contact Us</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-lg-4">
+                    <div class="widget">
+                        <h3>Previous Events</h3>
+                    </div>
+                     <div class="text-left">
+                    <div class="widget">
+                        <ul class="links list-unstyled" style="text-decoration: none !important;">
+                                    <li><a href="https://youtu.be/_tj-VVlNjZI" target="_blank">FCB Launch Moments - Dove Release</a></li>
+                                    <li><a href="https://youtu.be/2a5gP-3lD8A" target="_blank">Happy New Month</a></li>
+                                    <li><a href="https://youtu.be/3rdYm7tv270" target="_blank">FirstCentral We Moved</a></li>
+                                    <li><a href="https://youtu.be/Gkl9I4XTang" target="_blank">Rebranding Moments</a></li>
+                                </ul>
+                    </div>
+                       
+                    </div>
+                </div>
+            </div>
+
+            <div class="row justify-content-center text-center copyright">
+                <div class="col-md-8">
+                    <p>
+                        Copyright &copy;<script>document.write(new Date().getFullYear());</script>. All Rights Reserved. &mdash; Powered by <a href="https://firstcentralcreditbureau.com" target="_blank" rel="nofollow noopener">FirstCentral Credit Bureau</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Footer -->
+
+    <div id="overlayer"></div>
+    <div class="loader">
+      <div class="spinner-border" role="status">
+        <span class="sr-only">Loading...</span>
+      </div>
+    </div>
+
+    <script src="NICO_Assets/js/jquery-3.5.1.min.js"></script>
+    <script src="NICO_Assets/js/jquery-migrate-3.0.0.min.js"></script>
+    <script src="NICO_Assets/js/popper.min.js"></script>
+    <script src="NICO_Assets/js/bootstrap.min.js"></script>
+    <script src="NICO_Assets/js/owl.carousel.min.js"></script>
+    <script src="NICO_Assets/js/aos.js"></script>
+    <script src="NICO_Assets/js/imagesloaded.pkgd.js"></script>
+    <script src="NICO_Assets/js/isotope.pkgd.min.js"></script>
+    <script src="NICO_Assets/js/jquery.animateNumber.min.js"></script>
+    <script src="NICO_Assets/js/jquery.stellar.min.js"></script>
+    <script src="NICO_Assets/js/jquery.waypoints.min.js"></script>
+    <script src="NICO_Assets/js/jquery.fancybox.min.js"></script>
+    <script src="NICO_Assets/js/custom.js"></script>
+    <asp:ContentPlaceHolder ID="Scripts" runat="server">
+
+    </asp:ContentPlaceHolder>
+</body>
+</html>
